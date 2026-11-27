@@ -1,0 +1,25 @@
+---
+title: "Week 12-13 - Presentations and Celebration"
+author: "Colin Madland"
+date: "2026-11-27"
+date-modified: last-modified
+categories: [edci336]
+image: "moon.jpeg"
+bibliography: ../../refs.bib
+execute: 
+  freeze: false
+# draft: true
+# draft-mode: unlinked
+---
+ 
+# Week 12-13
+
+Thank you all for your work on the EdTech presentations! I appreciate how each of you put your own personalities and spin on your topics and chosen tools.
+
+We don't have any new content this week and our next class meeting will be our last ☹. However, there are a few things that you need to ensure are wrapped up.
+
+1. Make sure you have booked an assessment meeting with me. There is a link to the booking page on the [Social Spaces page](https://edtechuvic.ca/edci336/social-spaces-with-colin-fall-2026-a01/). These are **individual** meetings. Please come with a finished, or nearly finished, Wordpress portfolio. Aim to have this complete **before December 8**.  We will use the normal class Zoom session for these meetings.
+2. Ensure that I have links to your portfolio and EdTech presentations including planning docs.
+3. Please complete the EDCI 336 Self-Assessment survey on the [Surveys for A01 with Colin page](https://edtechuvic.ca/edci336/surveys-for-a01-with-colin/). Please do this before Thursday, Dec 3. It's the same survey you completed at the beginning of the course (and still reads 'Pre-Term').
+
+Please know that I am here and happy to help if you are feeling overwhelmed or have questions about the course expectations. 
